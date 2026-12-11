@@ -66,9 +66,12 @@ while opcao != "0":
     elif opcao == "8":
         cat = input("Categoria: ")
         total = 0
-        for i in range(len(valores)):
+        for i in range(len(categorias)):
             if categorias[i] == cat:
-                total = total + valores[i]
+                if tipos[i] == "Receita":
+                    total = total + valores[i]
+                else:
+                    total = total - valores[i]
         print("Total da categoria", cat, ":", total)
 
     elif opcao == "0":
