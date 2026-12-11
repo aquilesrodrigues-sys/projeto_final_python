@@ -6,16 +6,32 @@ def listar(dados):
     print("\n===== HISTÓRICO =====")
 
     for i, item in enumerate(dados, 1):
-        print(f"{i} - {item}")
+        print(
+            f"{i} - {item['tipo']} | "
+            f"{item['descricao']} | "
+            f"R$ {item['valor']:.2f} | "
+            f"{item['categoria']}"
+        )
 
 
 def pesquisar(dados):
-    termo = input("Digite o termo da pesquisa: ").lower()
+    termo = input("Digite o termo da pesquisa: ").strip().lower()
+
+    if termo == "":
+        print("Digite um termo válido.")
+        return
+
     encontrado = False
 
     for i, item in enumerate(dados, 1):
         if termo in str(item).lower():
-            print(f"{i} - {item}")
+            print(
+                f"{i} - {item['tipo']} | "
+                f"{item['descricao']} | "
+                f"R$ {item['valor']:.2f} | "
+                f"{item['categoria']}"
+            )
+
             encontrado = True
 
     if not encontrado:
@@ -40,6 +56,7 @@ def excluir(dados):
                 print("Movimentação excluída com sucesso!")
             else:
                 print("Exclusão cancelada.")
+
         else:
             print("Número inválido.")
 
