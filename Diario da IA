@@ -1,0 +1,24 @@
+Diário de utilização da Inteligência Artificial — FinControl
+
+Inteligência artificial utilizada: ChatGPT
+Projeto: FinControl — Sistema de Controle Financeiro
+
+1. Como podemos separar um sistema desenvolvido em Python em diferentes módulos, de modo que cada arquivo seja responsável por uma funcionalidade específica?
+
+Resposta: A modularização consiste em dividir o programa em arquivos menores, organizando as funções de acordo com suas responsabilidades. O arquivo principal pode ficar responsável pelo menu, enquanto os demais arquivos realizam o cadastro, a pesquisa, a exclusão, os cálculos financeiros e o armazenamento dos dados. Para utilizar as funções de outros arquivos, é necessário realizar sua importação.
+
+2. Por que o cálculo do saldo por categoria estava somando as despesas em vez de subtraí-las?
+
+Resposta: O problema ocorria porque o programa somava todos os valores pertencentes à categoria selecionada, sem verificar se eram receitas ou despesas. Para corrigir esse comportamento, é necessário utilizar uma estrutura condicional que identifique o tipo da movimentação, somando as receitas e subtraindo as despesas.
+
+3. Como evitar que o programa seja encerrado inesperadamente quando o usuário digitar letras em um campo que aceita apenas valores numéricos?
+
+Resposta: É possível utilizar o tratamento de exceções por meio das estruturas try e except. Quando uma conversão numérica inválida acontece, o Python gera uma exceção do tipo ValueError. Ao tratar essa exceção, o programa pode apresentar uma mensagem informando que o valor é inválido, sem interromper sua execução.
+
+4. O que significa a mensagem “nothing to commit, working tree clean” apresentada pelo Git  tentar realizar um commit?
+
+Resposta: Essa mensagem indica que o Git não identificou alterações pendentes nos arquivos rastreados pelo repositório. Isso pode acontecer porque as modificações já foram registradas em um commit, porque os arquivos não foram salvos ou porque outra cópia do projeto foi editada.ao
+
+5. Como verificar se os commits realizados localmente foram realmente enviados para o repositório remoto do GitHub?
+
+Resposta: O comando git fetch origin atualiza as referências do repositório remoto. Em seguida, o comando git log origin/main permite visualizar o histórico da branch principal remota. Também é possível utilizar git status para verificar se a branch local está sincronizada com o GitHub.
