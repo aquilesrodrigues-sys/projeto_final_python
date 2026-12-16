@@ -22,3 +22,7 @@ Resposta: Essa mensagem indica que o Git não identificou alterações pendentes
 5. Como verificar se os commits realizados localmente foram realmente enviados para o repositório remoto do GitHub?
 
 Resposta: O comando git fetch origin atualiza as referências do repositório remoto. Em seguida, o comando git log origin/main permite visualizar o histórico da branch principal remota. Também é possível utilizar git status para verificar se a branch local está sincronizada com o GitHub.
+
+6- Pergunta feita à IA: Como faço para alterar a descrição, o valor e a categoria de uma movimentação já cadastrada em uma lista de dicionários, sem precisar excluir e cadastrar novamente?
+
+Resposta da IA: Acessar a movimentação pelo índice da lista e utilizar as chaves do dicionário para substituir os valores antigos pelos novos. Utilizar numero - 1, pois os índices da lista começam em 0.
